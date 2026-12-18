@@ -76,7 +76,7 @@ jobs:
         with:
           host: ${{ secrets.TORRESOFT_SSH_HOST }}
           username: ${{ secrets.TORRESOFT_SSH_USERNAME }}
-          password: ${{ secrets.TORRESOFT_SSH_PASSWORD }}
+          key: ${{ secrets.TORRESOFT_SSH_KEY }}
           source: "dist/*,dist/.htaccess"
           target: "/var/www/portal-torresoft"
           strip_components: 1
@@ -86,7 +86,7 @@ jobs:
         with:
           host: ${{ secrets.TORRESOFT_SSH_HOST }}
           username: ${{ secrets.TORRESOFT_SSH_USERNAME }}
-          password: ${{ secrets.TORRESOFT_SSH_PASSWORD }}
+          key: ${{ secrets.TORRESOFT_SSH_KEY }}
           script: |
             chown -R www-data:www-data /var/www/portal-torresoft
             find /var/www/portal-torresoft -type d -exec chmod 755 {} \;

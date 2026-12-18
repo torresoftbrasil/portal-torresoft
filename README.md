@@ -45,7 +45,7 @@ No GitHub, cadastre em `Settings > Secrets and variables > Actions`:
 
 - `TORRESOFT_SSH_HOST`: IP ou host do VPS.
 - `TORRESOFT_SSH_USERNAME`: usuario SSH.
-- `TORRESOFT_SSH_PASSWORD`: senha SSH.
+- `TORRESOFT_SSH_KEY`: chave privada OpenSSH dedicada ao deploy, incluindo cabecalho e rodape. Cadastre a chave publica correspondente em `~/.ssh/authorized_keys` do usuario SSH no VPS.
 
 ### 4. E-mail do formulario de contato
 
